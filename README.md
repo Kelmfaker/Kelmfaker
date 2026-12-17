@@ -1,16 +1,13 @@
-## Hi there 👋
+# Bonjour, moi c’est Kaoutar 👋
 
-<!--
-**Kelmfaker/Kelmfaker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bienvenue sur mon profil GitHub !
 
-Here are some ideas to get you started:
+Je suis **pilote de projet informatique chez LUSEO**, où j’occupe ce poste depuis un an.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## À propos
+
+Cet espace présente mon parcours et mes activités autour du pilotage de projets informatiques.
+
+## Me retrouver
+
+[LinkedIn](https://www.linkedin.com/in/kaoutar-el-mfaker-003991134/)
